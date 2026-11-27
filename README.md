@@ -1,8 +1,8 @@
-# CosmeticSafe AI — Real World V4
+# CosmeticSafe 
 
 A Streamlit cosmetic-product screening project combining live product lookup, OCR/manual ingredient input, evidence-based ingredient references, chemical-structure ML screening, skin-type ML and potential-dupe detection.
 
-## V4 focus
+## focus
 - INCI-Beauty-style ingredient-by-ingredient presentation without copying its proprietary scoring system.
 - Local, auditable chemical identity bridges for common ingredients with a single well-defined molecular structure.
 - PubChem exact-identity fallback; no fuzzy chemical matching.
