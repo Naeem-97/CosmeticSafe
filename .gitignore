@@ -1,0 +1,33 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated cache
+data/tox21_cache/
+
+# Temporary and backup files
+*.bak
+*.tmp
+app backup.py
+src/backup.py
+# Dataset pending licence verification
+data/cosmetics.csv

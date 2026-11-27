@@ -1,0 +1,8 @@
+streamlit
+pandas
+scikit-learn
+Pillow
+pytesseract
+requests
+rdkit
+joblib
