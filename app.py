@@ -5,6 +5,8 @@ from pathlib import Path
 import sys
 import re
 import json
+import shutil
+
 
 import numpy as np
 from PIL import Image, ImageEnhance, ImageFilter, ImageOps
@@ -14,11 +16,11 @@ try:
 except ImportError:
     pytesseract = None
 
-TESSERACT_PATH = Path(
-    r"C:\Users\Sub Admin\AppData\Local\Tesseract-OCR\tesseract.exe"
-)
-if pytesseract is not None and TESSERACT_PATH.exists():
-    pytesseract.pytesseract.tesseract_cmd = str(TESSERACT_PATH)
+
+TESSERACT_PATH = shutil.which("tesseract")
+
+if pytesseract is not None and TESSERACT_PATH:
+    pytesseract.pytesseract.tesseract_cmd = TESSERACT_PATH
 
 
 # =========================================================
